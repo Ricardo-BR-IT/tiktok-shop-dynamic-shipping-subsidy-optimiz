@@ -1,0 +1,28 @@
+{
+  "slug": "tiktok-shop-dynamic-shipping-subsidy-optimiz",
+  "name": "TikTok Shop Dynamic Shipping Subsidy Optimizer",
+  "platform": "tiktok",
+  "niche": "TikTok Shop & TikTok for Business • Checkout Margin Automation",
+  "pitch_summary": "Automates real-time calculation and adjustment of shipping subsidies per SKU and region, maximizing order margin and reducing subsidy overspend by up to 18% via TikTok Shop API and live order data.",
+  "price_display": "$149/mo",
+  "actions": [
+    "calculate_optimal_subsidy",
+    "simulate_margin_impact",
+    "sync_subsidy_to_tiktok"
+  ],
+  "sample_payload": {
+    "sku_id": "SKU-123456",
+    "region": "US",
+    "base_shipping_cost": 7.25,
+    "current_subsidy": 3.0,
+    "average_order_value": 42.5,
+    "historical_conversion_rate": 0.045,
+    "target_margin_percent": 23
+  },
+  "scopes": [
+    "tiktok.shop.order.read",
+    "tiktok.shop.product.write",
+    "tiktok.business.analytics.read"
+  ],
+  "payment_url": "https://buy.stripe.com/cNicN7aoh1dM5C41ZN9N019"
+}
